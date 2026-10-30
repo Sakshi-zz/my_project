@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data (uncomment if you don't want raw CSVs in git)
+# data/*.csv
+# *.csv
+
+# OS
+.DS_Store
