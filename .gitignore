@@ -12,3 +12,15 @@ __pycache__/
 
 # OS
 .DS_Store
+
+# Models & large artifacts
+models/*.joblib
+data/district_map_data.json
+data/cleaned_data/*.csv
+data/cleaned_data/*.joblib
+data/processed/*.csv
+.venv/
+.venv-tf/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
