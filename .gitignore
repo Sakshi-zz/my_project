@@ -24,3 +24,6 @@ data/processed/*.csv
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
+backend/guardians.db
+.env
+backend/.env
